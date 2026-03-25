@@ -1,0 +1,543 @@
+.mobile-track-popup-md {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 80px; /* Leave space for nav */
+  height: calc(100vh - 80px);
+  background: white;
+  z-index: 1000;
+  display: flex; /* Changed to flex to always show on mobile */
+  flex-direction: column;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+
+/* Header Styles */
+.mobile-track-header-md {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 20px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.mobile-track-back-btn-md {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: #666;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-track-back-btn-md:hover {
+  background: #f5f5f5;
+}
+
+.mobile-track-title-md {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.mobile-track-close-btn-md {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  color: #666;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-track-close-btn-md:hover {
+  background: #f5f5f5;
+}
+
+/* Cards View Styles */
+.mobile-track-cards-content-md {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px 120px;
+  background: #f8f9fa;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+
+/* Enhanced iOS smooth scrolling fix */
+@supports (-webkit-overflow-scrolling: touch) {
+  .mobile-track-cards-content-md {
+    -webkit-overflow-scrolling: touch;
+    transform: translateZ(0);
+    will-change: scroll-position;
+  }
+}
+
+.mobile-track-cards-content-md {
+  transform: translate3d(0, 0, 0);
+  -webkit-transform: translate3d(0, 0, 0);
+}
+
+.mobile-track-order-card-md {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.mobile-track-order-card-md:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.mobile-track-order-card-md:last-child {
+  margin-bottom: 0;
+}
+
+.mobile-track-card-avatar-md {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.mobile-track-card-avatar-md img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-track-card-content-md {
+  width: 100%;
+}
+
+.mobile-track-card-header-md {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mobile-track-card-name-md {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-track-verification-badge-md {
+  flex-shrink: 0;
+}
+
+.mobile-track-card-order-md {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.mobile-track-card-status-section-md {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-track-card-status-md {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-track-status-label-md {
+  font-size: 12px;
+  color: #e91e63;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.mobile-track-status-value-md {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.mobile-track-card-call-btn-md {
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mobile-track-card-call-btn-md:hover {
+  background: #ad1457;
+}
+
+.mobile-track-card-call-btn-md:active {
+  transform: scale(0.98);
+}
+
+/* Timeline View Styles (existing styles) */
+.mobile-track-content-md {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 0 120px 0;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+
+@supports (-webkit-overflow-scrolling: touch) {
+  .mobile-track-content-md {
+    -webkit-overflow-scrolling: touch;
+    transform: translateZ(0);
+    will-change: scroll-position;
+  }
+}
+
+.mobile-track-content-md {
+  transform: translate3d(0, 0, 0);
+  -webkit-transform: translate3d(0, 0, 0);
+  height: 90%;
+}
+
+.mobile-track-profile-section-md {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 20px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.mobile-track-avatar-md {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.mobile-track-avatar-md img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mobile-track-profile-info-md {
+  flex: 1;
+}
+
+.mobile-track-name-md {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-verification-badge-md {
+  flex-shrink: 0;
+}
+
+.mobile-track-location-md {
+  font-size: 14px;
+  color: #666;
+}
+
+.mobile-track-stats-section-md {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.mobile-track-stats-md {
+  display: flex;
+  gap: 40px;
+}
+
+.mobile-track-rating-md,
+.mobile-track-reviews-md {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-stat-value-md {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e91e63;
+  margin-bottom: 4px;
+}
+
+.mobile-stat-label-md {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mobile-track-call-btn-md {
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.mobile-track-call-btn-md:hover {
+  background: #ad1457;
+}
+
+.mobile-track-call-btn-md:active {
+  transform: scale(0.98);
+}
+
+.mobile-track-timeline-section-md {
+  padding: 24px 20px;
+  background: white;
+}
+
+.mobile-timeline-item-md {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 0;
+  position: relative;
+}
+
+.mobile-timeline-item-md:last-child {
+  margin-bottom: 0;
+}
+
+.mobile-timeline-marker-md {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.mobile-timeline-dot-md {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ddd;
+  position: relative;
+  z-index: 2;
+}
+
+.mobile-timeline-item-md.completed .mobile-timeline-dot-md {
+  background: #9e9e9e;
+}
+
+.mobile-timeline-item-md.current .mobile-timeline-dot-md {
+  background: #e91e63;
+}
+
+.mobile-timeline-line-md {
+  width: 2px;
+  height: 50px;
+  background: #ddd;
+  margin-top: 0px;
+}
+
+.mobile-timeline-item-md.completed .mobile-timeline-line-md {
+  background: #9e9e9e;
+}
+
+.mobile-timeline-content-md {
+  flex: 1;
+  padding-top: 2px;
+}
+
+.mobile-timeline-title-md {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.mobile-timeline-description-md {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Loading and Error States */
+.mobile-track-loading-md,
+.mobile-track-error-md,
+.mobile-track-empty-md {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-grow: 1;
+  padding: 40px 20px;
+  background-color: #f8f9fa;
+}
+
+.mobile-track-loading-spinner-md {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #e91e63;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.mobile-track-error-md p {
+  color: red;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.mobile-track-empty-md h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.mobile-track-empty-md p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.mobile-track-retry-btn-md {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  margin-top: 15px;
+}
+
+.mobile-track-retry-btn-md:hover {
+  background-color: #d81b60;
+}
+
+/* Show only on mobile devices */
+@media (max-width: 768px) {
+  .mobile-track-popup-md {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Enhanced scrollbar styling for mobile */
+.mobile-track-cards-content-md::-webkit-scrollbar,
+.mobile-track-content-md::-webkit-scrollbar {
+  width: 4px;
+}
+
+.mobile-track-cards-content-md::-webkit-scrollbar-track,
+.mobile-track-content-md::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.mobile-track-cards-content-md::-webkit-scrollbar-thumb,
+.mobile-track-content-md::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+}
+
+.mobile-track-cards-content-md::-webkit-scrollbar-thumb:hover,
+.mobile-track-content-md::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Safe area handling for devices with notches */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .mobile-track-header-md {
+    padding-top: calc(env(safe-area-inset-top) + 16px);
+  }
+}
+
+/* Fine-tune for smaller mobile screens */
+@media (max-width: 480px) {
+  .mobile-track-header-md {
+    padding: 15px 16px 12px;
+  }
+
+  .mobile-track-cards-content-md {
+    padding: 12px 16px 120px;
+    height: 90%;
+  }
+
+  .mobile-track-order-card-md {
+    padding: 16px;
+  }
+
+  .mobile-track-card-status-section-md {
+    /* flex-direction: column; */
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .mobile-track-profile-section-md {
+    padding: 20px 16px;
+  }
+
+  .mobile-track-stats-section-md {
+    padding: 16px;
+  }
+
+  .mobile-track-stats-md {
+    gap: 30px;
+  }
+
+  .mobile-track-timeline-section-md {
+    padding: 20px 16px;
+  }
+
+  .mobile-timeline-item-md {
+    gap: 12px;
+    margin-bottom: 0px;
+  }
+}
+
+/* Hide on desktop */
+@media (min-width: 769px) {
+  .mobile-track-popup-md {
+    display: none !important;
+  }
+}

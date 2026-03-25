@@ -1,0 +1,233 @@
+.subscription-management-spm {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  font-family: "Inter", sans-serif;
+  max-width: 900px; /* Adjust max-width for better layout */
+  margin: 20px auto; /* Center the component */
+}
+
+.spm-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.spm-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.spm-section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.spm-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.spm-input,
+.spm-select,
+.spm-textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #333;
+  background-color: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.spm-input:focus,
+.spm-select:focus,
+.spm-textarea:focus {
+  outline: none;
+  border-color: #e91e63;
+  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+  background-color: white;
+}
+
+.spm-textarea {
+  grid-column: 1 / -1; /* Span full width */
+  resize: vertical;
+}
+
+.spm-button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.spm-button-primary {
+  background: linear-gradient(135deg, #e91e63, #d81b60);
+  color: white;
+  border: none;
+}
+
+.spm-button-primary:hover {
+  background: linear-gradient(135deg, #d81b60, #c2185b);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+}
+
+.spm-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.spm-plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.spm-plan-card {
+  background: #fdfdfd;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+}
+
+.spm-plan-card:hover {
+  border-color: #e91e63;
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.08);
+}
+
+.spm-plan-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e91e63;
+  margin: 0;
+}
+
+.spm-plan-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.spm-plan-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  flex-grow: 1; /* Push buttons to bottom */
+}
+
+.spm-card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.spm-button-edit,
+.spm-button-save {
+  background: #4caf50; /* Green for edit/save */
+  color: white;
+  border: none;
+}
+
+.spm-button-edit:hover,
+.spm-button-save:hover {
+  background: #43a047;
+}
+
+.spm-button-delete,
+.spm-button-cancel {
+  background: #f44336; /* Red for delete/cancel */
+  color: white;
+  border: none;
+}
+
+.spm-button-delete:hover,
+.spm-button-cancel:hover {
+  background: #e53935;
+}
+
+.spm-message {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 15px;
+  border: 1px solid #a5d6a7;
+}
+
+.spm-error {
+  background-color: #ffebee;
+  color: #d32f2f;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 15px;
+  border: 1px solid #ef9a9a;
+}
+
+.spm-no-data {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+  font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .spm-title {
+    font-size: 24px;
+  }
+
+  .spm-section {
+    padding: 20px;
+  }
+
+  .spm-section-title {
+    font-size: 18px;
+  }
+
+  .spm-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spm-plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spm-button {
+    width: 100%;
+  }
+
+  .spm-card-actions {
+    flex-direction: column;
+  }
+}

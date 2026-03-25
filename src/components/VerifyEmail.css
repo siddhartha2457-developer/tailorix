@@ -1,0 +1,584 @@
+.verify-email-container-vf {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+.verify-email-wrapper-vf {
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.verify-email-card-vf {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  animation: slideUp 0.6s ease-out;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-header-vf {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 100%);
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-header-vf::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(255, 255, 255, 0.1) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.card-title-vf {
+  margin: 0 0 12px 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.card-subtitle-vf {
+  margin: 0;
+  font-size: 16px;
+  opacity: 0.95;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}
+
+.card-content-vf {
+  padding: 40px 30px;
+}
+
+/* OTP Input Section */
+.otp-section-vf {
+  text-align: center;
+}
+
+.email-display-vf {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border: 1px solid #dee2e6;
+}
+
+.email-display-vf p {
+  margin: 0;
+  color: #495057;
+  font-size: 15px;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.change-email-btn-vf {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 100%);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+}
+
+.change-email-btn-vf:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+}
+
+.otp-inputs-vf {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+  flex-wrap: wrap;
+}
+
+.otp-input-vf {
+  width: 55px;
+  height: 65px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #374151;
+  transition: all 0.3s ease;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.otp-input-vf:focus {
+  outline: none;
+  border-color: #e91e63;
+  box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.15), 0 4px 6px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+.otp-input-vf:disabled {
+  background: #f8f9fa;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Messages */
+.message-vf {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.message-vf.error-vf {
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.message-vf.success-vf {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+/* Status Sections */
+.status-section-vf {
+  text-align: center;
+}
+
+.status-section-vf.success-vf {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.status-section-vf.error-vf {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.success-icon-vf,
+.error-icon-vf {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-icon-vf {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  animation: checkmark 0.8s ease-out;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+}
+
+.error-icon-vf {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  animation: errorShake 0.8s ease-out;
+  box-shadow: 0 10px 25px rgba(239, 68, 68, 0.3);
+}
+
+@keyframes checkmark {
+  0% {
+    transform: scale(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.3) rotate(180deg);
+  }
+  100% {
+    transform: scale(1) rotate(360deg);
+    opacity: 1;
+  }
+}
+
+@keyframes errorShake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}
+
+.success-icon-vf svg,
+.error-icon-vf svg {
+  width: 50%;
+  height: 50%;
+}
+
+.success-title-vf,
+.error-title-vf {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+}
+
+.success-title-vf {
+  color: #065f46;
+}
+
+.error-title-vf {
+  color: #dc2626;
+}
+
+.success-message-vf,
+.error-message-vf {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+.user-info-vf {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 1px solid #a7f3d0;
+  border-radius: 16px;
+  padding: 25px;
+  margin: 30px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-text-vf {
+  color: #065f46;
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0 0 10px 0;
+}
+
+.email-text-vf {
+  color: #047857;
+  font-size: 15px;
+  margin: 0 0 6px 0;
+  font-weight: 500;
+}
+
+.role-text-vf {
+  color: #047857;
+  font-size: 13px;
+  margin: 0;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+/* Buttons - Both with and without -vf postfix for compatibility */
+.action-buttons-vf,
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.btn-vf,
+.btn {
+  padding: 16px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-vf::before,
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn-vf:hover::before,
+.btn:hover::before {
+  left: 100%;
+}
+
+.btn-vf:disabled,
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+.btn-vf:disabled::before,
+.btn:disabled::before {
+  display: none;
+}
+
+.btn-primary-vf,
+.btn-primary {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 100%);
+  color: white;
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.3);
+}
+
+.btn-primary-vf:hover:not(:disabled),
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(233, 30, 99, 0.4);
+}
+
+.btn-outline-vf,
+.btn-outline {
+  background: transparent;
+  color: #e91e63;
+  border: 2px solid #e91e63;
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.1);
+}
+
+.btn-outline-vf:hover:not(:disabled),
+.btn-outline:hover:not(:disabled) {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 100%);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.3);
+}
+
+.btn-vf:active,
+.btn:active {
+  transform: translateY(0);
+}
+
+/* Success and Error titles without -vf postfix for compatibility */
+.success-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+  color: #065f46;
+}
+
+.error-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+  color: #dc2626;
+}
+
+.success-message {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+.error-message {
+  color: #6b7280;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0 0 30px 0;
+}
+
+/* Spinner */
+.spinner-small-vf,
+.spinner-small {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Help Section */
+.help-section-vf {
+  text-align: center;
+}
+
+.help-text-vf {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  margin: 0;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.help-text-vf {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #8b5cf6;
+  line-height: 1.5;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .verify-email-container-vf {
+    padding: 16px;
+  }
+
+  .card-header-vf {
+    padding: 30px 20px;
+  }
+
+  .card-title-vf {
+    font-size: 26px;
+  }
+
+  .card-content-vf {
+    padding: 30px 20px;
+  }
+
+  .otp-inputs-vf {
+    gap: 10px;
+  }
+
+  .otp-input-vf {
+    width: 48px;
+    height: 58px;
+    font-size: 20px;
+  }
+
+  .email-display-vf {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .success-title-vf,
+  .error-title-vf,
+  .success-title,
+  .error-title {
+    font-size: 22px;
+  }
+
+  .success-icon-vf,
+  .error-icon-vf {
+    width: 75px;
+    height: 75px;
+  }
+
+  .action-buttons-vf,
+  .action-buttons {
+    margin-top: 30px;
+    gap: 12px;
+  }
+
+  .btn-vf,
+  .btn {
+    padding: 14px 24px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .otp-inputs-vf {
+    gap: 8px;
+  }
+
+  .otp-input-vf {
+    width: 42px;
+    height: 52px;
+    font-size: 18px;
+  }
+
+  .card-title-vf {
+    font-size: 24px;
+  }
+
+  .success-title-vf,
+  .error-title-vf,
+  .success-title,
+  .error-title {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .otp-input-vf {
+    width: 38px;
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .card-header-vf {
+    padding: 25px 15px;
+  }
+
+  .card-content-vf {
+    padding: 25px 15px;
+  }
+}

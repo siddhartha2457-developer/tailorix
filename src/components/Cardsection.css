@@ -1,0 +1,322 @@
+.cards-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px 0 30px 30px;
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.card-heading h2 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.card-heading h2 span {
+  font-weight: 600;
+}
+
+.card-heading p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Card Slider Container */
+.card-slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.cards-home {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+  flex: 1;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+}
+
+.cards-home::-webkit-scrollbar {
+  display: none; /* WebKit */
+}
+
+/* Scroll Buttons */
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  color: #666;
+}
+
+.scroll-btn:hover {
+  background: #f8f9fa;
+  border-color: #d0d0d0;
+  color: #333;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.scroll-btn:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.scroll-btn-left {
+  left: -20px;
+}
+
+.scroll-btn-right {
+  right: 10px;
+}
+
+.card-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.card-img {
+  position: relative;
+  width: 100%;
+  height: 210px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heart-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 25px;
+  height: 21px;
+  cursor: pointer;
+}
+
+.heart-icon img {
+  width: 100%;
+  height: 100%;
+  transition: filter 0.3s;
+}
+
+.heart-icon.fav img {
+  filter: none;
+  background: #e21960;
+}
+
+.card-detail {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-detail h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-detail .verified {
+  color: #ff0073;
+  height: 16px;
+}
+
+.card-detail p {
+  margin: 0;
+  font-size: 13px;
+  color: black;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #333;
+}
+
+.rating img {
+  width: 14px;
+  height: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .cards-section {
+    padding: 20px 0 20px 16px;
+  }
+
+  .card-heading h2 {
+    font-size: 18px;
+  }
+
+  .card-heading p {
+    font-size: 13px;
+  }
+
+  .card-item {
+    min-width: 140px;
+    width: 180px;
+  }
+
+  .card-img {
+    height: 180px;
+  }
+
+  .scroll-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .scroll-btn-left {
+    left: -18px;
+  }
+
+  .scroll-btn-right {
+    right: 8px;
+  }
+
+  .scroll-btn svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-section {
+    padding: 16px 0 16px 20px;
+  }
+  .heart-icon {
+    position: absolute;
+    top: 13px;
+    right: 15px;
+    width: 19px;
+    height: 16px;
+    cursor: pointer;
+  }
+
+  .card-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .card-heading h2 {
+    font-size: 17px;
+  }
+
+  .card-heading p {
+    font-size: 12px;
+    display: none;
+  }
+
+  .card-item {
+    min-width: 130px;
+    width: 160px;
+  }
+
+  .card-img {
+    height: 160px;
+    border-radius: 12px;
+  }
+
+  .scroll-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .scroll-btn-left {
+    left: -16px;
+  }
+
+  .scroll-btn-right {
+    right: 6px;
+  }
+
+  .scroll-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .card-detail h4 {
+    font-size: 13px;
+  }
+
+  .card-detail p {
+    font-size: 12px;
+  }
+
+  .rating {
+    font-size: 12px;
+  }
+}
+
+/* Hide scroll buttons on very small screens where touch scrolling is preferred */
+@media (max-width: 360px) {
+  .scroll-btn {
+    display: none;
+  }
+}
+
+.top-right-view-more-btn {
+  position: absolute;
+  top: 0px;
+  right: 12px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  transition: box-shadow 0.2s;
+}
+
+/* .top-right-view-more-btn:hover::after {
+  content: "View more";
+  position: absolute;
+  top: 50%;
+  right: 90%;
+  transform: translateY(-50%);
+  background: #e21960;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 4px 14px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  white-space: nowrap;
+  z-index: 10;
+  opacity: 1;
+  pointer-events: none;
+} */

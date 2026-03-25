@@ -1,0 +1,231 @@
+.mobile-pricing-detail-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 50%, #f8b500 100%);
+  z-index: 1100;
+  display: none;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.mobile-pricing-detail-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 20px 16px;
+  background: transparent;
+}
+
+.mobile-detail-back-btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+  transition: background 0.2s ease;
+}
+
+.mobile-detail-back-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.mobile-detail-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.mobile-detail-spacer {
+  width: 40px;
+}
+
+.mobile-detail-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.mobile-detail-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.mobile-detail-card.basic {
+  border: 2px solid #4caf50;
+}
+
+.mobile-detail-card.advance {
+  border: 2px solid #e91e63;
+}
+
+.mobile-detail-card.premium {
+  border: 2px solid #333;
+}
+
+.mobile-detail-card-header {
+  margin-bottom: 24px;
+}
+
+.mobile-detail-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mobile-detail-plan-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-detail-plan-badge {
+  background: #4caf50;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mobile-detail-plan-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #e91e63;
+}
+
+.mobile-detail-plan-price-free {
+  font-size: 24px;
+  font-weight: 700;
+  color: #4caf50;
+}
+
+.mobile-detail-plan-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.mobile-detail-features {
+  margin-bottom: 32px;
+}
+
+.mobile-detail-feature-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  gap: 16px;
+}
+
+.mobile-detail-feature-row:last-child {
+  border-bottom: none;
+}
+
+.mobile-detail-feature-label {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  flex: 1;
+}
+
+.mobile-detail-feature-value {
+  font-size: 14px;
+  color: #666;
+  text-align: right;
+  flex-shrink: 0;
+  max-width: 50%;
+}
+
+.mobile-detail-continue-btn {
+  width: 100%;
+  border: none;
+  border-radius: 25px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mobile-detail-continue-btn.default {
+  background: #333;
+  color: white;
+}
+
+.mobile-detail-continue-btn.default:hover {
+  background: #555;
+}
+
+.mobile-detail-continue-btn.advance {
+  background: linear-gradient(135deg, #e91e63 0%, #ad1457 100%);
+  color: white;
+}
+
+.mobile-detail-continue-btn.advance:hover {
+  background: linear-gradient(135deg, #ad1457 0%, #880e4f 100%);
+}
+
+.mobile-detail-continue-btn:active {
+  transform: scale(0.98);
+}
+
+/* Show only on mobile devices */
+@media (max-width: 768px) {
+  .mobile-pricing-detail-overlay {
+    display: flex;
+  }
+}
+
+/* Safe area handling for devices with notches */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .mobile-detail-header {
+    padding-top: calc(env(safe-area-inset-top) + 16px);
+  }
+}
+
+/* Enhanced scrolling for mobile */
+.mobile-detail-content {
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobile-detail-content::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-detail-content {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

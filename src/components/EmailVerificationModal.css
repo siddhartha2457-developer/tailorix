@@ -1,0 +1,351 @@
+.email-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  height: 100vh;
+  font-family: "Inter", sans-serif;
+  overflow-y: auto; /* Allow scrolling for longer forms */
+}
+
+.email-modal {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px; /* Slightly wider for more fields */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: modalSlideIn 0.3s ease-out;
+  margin: auto; /* Center vertically if content is short */
+  max-height: 100vh;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.email-modal-content {
+  padding: 32px 24px;
+}
+
+.email-title {
+  font-size: 21px;
+  font-weight: 500;
+  color: black;
+  text-align: center;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+}
+
+.form-message {
+  background-color: #ffebee;
+  color: #f44336;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.email-input-section {
+  margin-bottom: 20px; /* Slightly reduced margin for more fields */
+}
+
+.input-label {
+  display: block;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.email-input-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  overflow: hidden;
+  position: relative; /* Added for password toggle button positioning */
+}
+
+.email-input {
+  flex: 1;
+  padding: 12px 16px;
+  padding-right: 45px; /* Space for icon */
+  border: none;
+  background: white;
+  font-size: 16px;
+  color: black;
+  outline: none;
+  width: 100%; /* Ensure select takes full width */
+}
+
+.email-input::placeholder {
+  color: #9ca3af;
+}
+
+.email-input:focus {
+  outline: none;
+}
+
+.email-input-container:focus-within {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 3px rgba(236, 72, 153, 0.1);
+}
+
+.email-icon {
+  position: absolute;
+  right: 12px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle-btn:hover {
+  color: #374151;
+}
+
+.register-btn5 {
+  width: 100%;
+  background: linear-gradient(180deg, #ff0073 0%, #ff005a 100%);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 10px 0 16px 0;
+}
+
+.register-btn5:hover {
+  background: linear-gradient(135deg, #be185d 0%, #9d174d 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+}
+
+.register-btn5:active {
+  transform: translateY(0);
+}
+
+/* Divider Section */
+.divider-section {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.divider-text {
+  padding: 0 16px;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Helper Links Section */
+.helper-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toggle-mode-btn {
+  width: 100%;
+  background: transparent;
+  color: #6b7280;
+  border: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+}
+
+.toggle-mode-btn:hover {
+  color: #374151;
+  background: #f9fafb;
+}
+
+.vendor-link {
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  color: #374151;
+  font-weight: 600;
+  border: 1px solid #d1d5db;
+}
+
+.vendor-link:hover {
+  background: linear-gradient(135deg, #e5e7eb, #d1d5db);
+  color: #111827;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.address-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.address-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Close Button */
+.email-modal-close-btn {
+  position: absolute;
+ 
+  right: 36%;
+  cursor: pointer;
+  z-index: 10;
+  background: none;
+  border: none;
+  padding: 4px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.email-modal-close-btn:hover {
+  background: #f2f2f2;
+}
+
+/* Back Button */
+.email-modal-back-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: #222;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 8px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.email-modal-back-btn:hover {
+  background: #f2f2f2;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .email-modal {
+    margin: 20px;
+    max-width: none;
+    max-height: 85vh;
+        overflow-y: auto;
+  }
+
+  .email-modal-content {
+    padding: 24px 20px;
+  }
+
+  .email-title {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .input-label {
+    font-size: 12px;
+  }
+
+  .email-input {
+    padding: 12px 14px;
+    padding-right: 40px;
+  }
+
+  .divider-text {
+    padding: 0 12px;
+    font-size: 12px;
+  }
+  .email-modal-overlay{
+    height: 89vh;
+  }
+  .email-modal-close-btn {
+  position: absolute;
+  top: 40px;
+  right: 45px;
+
+}
+}
+
+/* Google OAuth Button Styles */
+.google-oauth-btn {
+  width: 100%;
+  padding: 12px 16px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+}
+
+.google-oauth-btn:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.google-oauth-btn:active {
+  transform: translateY(1px);
+}
+
+.google-oauth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.google-icon {
+  flex-shrink: 0;
+}

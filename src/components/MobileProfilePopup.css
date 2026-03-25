@@ -1,0 +1,447 @@
+/* Base styles for Mobile Profile Popup */
+.mobile-profile-popup-fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: white; /* Full white background for mobile popups */
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Prevent scrolling on the wrapper */
+}
+
+/* Header styles for MobileProfilePopup.jsx */
+.mobile-profile-header3 {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.mobile-profile-back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  margin-right: 16px;
+}
+
+.mobile-profile-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  flex-grow: 1; /* Allow title to take available space */
+  text-align: center; /* Center the title */
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 100px); /* Adjust width to make space for back button */
+}
+
+.mobile-profile-header-spacer {
+  width: 40px; /* To balance the back button on the left */
+}
+
+/* Content area for MobileProfilePopup.jsx */
+.mobile-profile-content {
+  flex-grow: 1; /* Allow content to take remaining space */
+  overflow-y: auto; /* Enable scrolling for content */
+  padding: 20px;
+  height: calc(100vh - 140px); /* Account for header and bottom navbar */
+  background-color: #f8f8f8; /* Light background for content area */
+}
+
+/* User Info Section */
+.mobile-user-info-section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.mobile-user-name-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.mobile-user-name {
+  font-size: 24px;
+  font-weight: 700;
+  color: #222;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-edit-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #e91e63;
+  padding: 5px;
+}
+
+.mobile-info-table {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.mobile-table-row-mp {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.mobile-table-cell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-table-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.mobile-table-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.mobile-contact-info {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.mobile-contact-info p {
+  margin-bottom: 4px;
+}
+
+/* Shared Section Styling (e.g., Add Price Details, Upload Catalogue, Connect Instagram) */
+.mobile-body-measurements-section,
+.mobile-connect-instagram-section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+
+}
+
+.mobile-body-measurements-section:active,
+.mobile-connect-instagram-section:active {
+  transform: scale(0.98);
+}
+
+.mobile-measurements-icon,
+.mobile-instagram-icon-placeholder {
+  flex-shrink: 0;
+  margin-right: 15px;
+}
+
+.mobile-measurements-icon div,
+.mobile-instagram-icon-placeholder img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   /* Accent color for icons */
+}
+
+.mobile-instagram-icon-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  max-width: 40px;
+}
+
+.mobile-measurements-text,
+.mobile-instagram-text {
+  flex-grow: 1;
+}
+
+.mobile-measurements-text h3,
+.mobile-instagram-text h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  margin: 0 0 4px 0;
+}
+
+.mobile-measurements-text p,
+.mobile-instagram-text p {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.mobile-measurements-edit,
+.mobile-instagram-edit {
+  background: none;
+  border: none;
+  color: #999;
+  padding: 5px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* Menu Items Section */
+.mobile-menu-item-mpp {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  /* margin-bottom: 20px; */
+}
+
+.mobile-menu-item-mpp {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-menu-item-mpp:last-child {
+  border-bottom: none;
+}
+
+.mobile-menu-item-mpp:hover {
+  background-color: #f8f8f8;
+}
+
+.mobile-menu-icon-placeholder {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+}
+
+.mobile-menu-icon-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mobile-menu-text {
+  flex-grow: 1;
+}
+
+.mobile-menu-arrow {
+  color: #999;
+}
+
+.mobile-logout-item {
+  color: #e91e63;
+    font-weight: 500;
+    display: flex
+;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+}
+
+/* Loading Spinner */
+.mobile-loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #e91e63; /* Accent color for spinner */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the spinner */
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Desktop-specific styles (from previous profile-popup-exact) */
+.profile-popup-exact-md {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  color: #333;
+}
+.close-btn:hover {
+  background: #f5f5f5;
+}
+
+/* .profile-popup-header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+} */
+
+.profile-popup-header h2 {
+   font-size: 20px;
+    font-weight: 600;
+    color: black;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.profile-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.profile-picture {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #e91e63;
+}
+
+.profile-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.profile-info p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.profile-menu {
+  padding: 20px;
+}
+
+.menu-item-mpp {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.menu-item-mpp:last-child {
+  border-bottom: none;
+}
+
+.menu-item-mpp:hover {
+  background-color: #f9f9f9;
+}
+
+.menu-icon {
+  margin-right: 15px;
+  color: #e91e63;
+  display: flex;
+  align-items: center;
+}
+
+.menu-item-mpp span {
+  flex-grow: 1;
+  font-size: 15px;
+  color: #333;
+}
+
+.arrow-icon {
+  color: #999;
+}
+
+/* Error and Empty States */
+.loading-container,
+.error-container,
+.empty-state-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-grow: 1; /* Allow them to fill available space */
+  padding: 40px;
+  background-color: #f8f8f8;
+}
+
+.error-container p,
+.empty-state-container p {
+  color: #e91e63; /* Red for error */
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.empty-state-container p {
+  color: #666; /* Gray for empty state */
+}
+
+.retry-button {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.retry-button:hover {
+  background-color: #d81b60;
+}

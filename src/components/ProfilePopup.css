@@ -1,0 +1,361 @@
+.profile-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 1000;
+  padding-top: 80px;
+}
+
+.profile-popup-exact {
+  background: white;
+  border-radius: 12px 0 0 12px;
+  width: 400px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  max-height: 545px;
+  overflow-y: scroll;
+}
+
+.profile-popup-header {
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid #f0f0f0;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.profile-popup-header h2 {
+     font-size: 20px;
+    font-weight: 600;
+    color: black;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.user-info-section {
+  padding: 20px 27px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.user-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.user-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e91e63;
+}
+
+.edit-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #666;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.edit-icon:hover {
+  background: #f5f5f5;
+}
+
+.contact-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.info-table {
+  padding: 16px 24px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.table-row-pp {
+  display: flex;
+  justify-content: space-between;
+}
+
+.table-cell {
+  flex: 1;
+  text-align: center;
+}
+
+.table-label {
+  display: block;
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.table-value {
+  display: block;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.become-tailorix-section {
+  background: #000;
+  margin: 16px 24px;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.become-tailorix-section:hover {
+  background: #222;
+}
+
+.tailorix-icon {
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.tailorix-icon img {
+  width: 40px;
+  height: 40px;
+}
+
+.tailorix-text h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.tailorix-text p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.body-measurements-section {
+  padding: 20px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+}
+
+.measurements-icon {
+ 
+  
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  align-self: center;
+  
+}
+.measurements-icon img {
+  width: 40px;
+  height: 40px;
+}
+
+.measurements-text {
+  flex: 1;
+}
+
+.measurements-text h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.measurements-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.measurements-edit {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #666;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.measurements-edit:hover {
+  background: #f5f5f5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .profile-popup-exact {
+    width: 90vw;
+    margin: 0;
+  }
+
+  .profile-popup-overlay {
+    padding-top: 0;
+  }
+}
+
+.connect-instagram-section {
+  padding: 20px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+}
+
+.instagram-icon-placeholder {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  align-self: center;
+  
+}
+.instagram-icon-placeholder img {
+  width: 35px;
+  height: 35spx;
+}
+
+.instagram-text {
+  flex: 1;
+}
+
+.instagram-text h3 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.instagram-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+.instagram-edit {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  color: #666;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.instagram-edit:hover {
+  background: #f5f5f5;
+}
+
+.menu-items {
+  padding: 8px 0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.menu-item:hover {
+  background: #f8f9fa;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-icon-placeholder {
+  width: 24px;
+  height: 24px;
+ 
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  
+}
+.menu-icon-placeholder img {
+  width: 38px;
+  
+}
+.menu-text {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.menu-arrow {
+  color: #999;
+  flex-shrink: 0;
+}
+
+.logout-item {
+  border-top: 1px solid #f0f0f0;
+  margin-top: 8px;
+}
+
+.logout-item .menu-text {
+  color: black;
+}
+
+
+
+.logout-item:hover .menu-text {
+  color: #e91e63;
+}
+
+
+
+/* Scrollbar Styling */
+.profile-popup-exact::-webkit-scrollbar {
+  width: 6px;
+}
+
+.profile-popup-exact::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.profile-popup-exact::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.profile-popup-exact::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

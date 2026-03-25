@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+.terms-container {
+  min-height: 100vh;
+  background-color: white;
+  color: black;
+  font-family: "Inter", sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.terms-content {
+  max-width: 1150px;
+  width: 100%;
+  text-align: center;
+}
+
+.terms-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: black;
+  line-height: 1.2;
+  margin-top: 1.5rem;
+}
+
+.terms-subtitle {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  color: black;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.terms-text {
+  text-align: left;
+  line-height: 1.6;
+}
+
+.welcome-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: black;
+  font-weight: 400;
+}
+
+.terms-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.terms-list li {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: black;
+  font-weight: 400;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.terms-list li::before {
+  content: "•";
+  color: black;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.contact-text {
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  color: black;
+  font-weight: 400;
+}
+
+.email-link {
+  color: #4a9eff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .terms-container {
+    padding: 20px 15px;
+  }
+
+  .terms-title {
+    font-size: 2rem;
+  }
+
+  .terms-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .welcome-text,
+  .terms-list li,
+  .contact-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-title {
+    font-size: 1.75rem;
+  }
+
+  .terms-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .welcome-text,
+  .terms-list li,
+  .contact-text {
+    font-size: 0.9rem;
+  }
+}

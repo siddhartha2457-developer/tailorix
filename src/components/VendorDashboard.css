@@ -1,0 +1,336 @@
+.vendor-dashboard-vd {
+  min-height: 70vh;
+  background: #f8f9fa;
+  font-family: "Inter", sans-serif;
+  padding: 20px;
+  /* background: red; */
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(226, 25, 96, 0.2) 100%);
+}
+
+.dashboard-container-vd {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+}
+
+/* Main Dashboard Panel */
+.dashboard-main-panel-vd {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header Section */
+.dashboard-header-vd {
+  background: linear-gradient(135deg, #e91e63 0%, #d81b60 100%);
+  color: white;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.earnings-section-vd,
+.orders-section-vd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.earnings-label-vd,
+.orders-label-vd {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.earnings-amount-vd,
+.orders-count-vd {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Orders Table */
+.orders-table-container-vd {
+  padding: 0;
+}
+
+.table-header-vd {
+  display: grid;
+  grid-template-columns: 150px 150px 140px 120px 100px 120px 100px 100px 120px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 16px 20px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.header-cell-vd {
+  display: flex;
+  align-items: center;
+}
+
+.table-body-vd {
+  background: white;
+  overflow-y: scroll;
+  max-height: 321px;
+}
+
+.table-row-vd {
+  display: grid;
+  grid-template-columns: 150px 150px 140px 120px 100px 120px 100px 100px 120px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+
+.table-row-vd:hover {
+  background: #f8f9fa;
+}
+
+.table-row-vd:last-child {
+  border-bottom: none;
+}
+
+.table-cell-vd {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+}
+
+.order-no-cell-vd {
+  font-weight: 600;
+  color: #666;
+}
+
+.customer-name-cell-vd {
+  font-weight: 500;
+}
+
+.contact-cell-vd {
+  color: #666;
+}
+
+.received-date-cell-vd,
+.delivery-date-cell-vd {
+  color: #666;
+}
+
+.order-amount-cell-vd {
+  font-weight: 600;
+  color: #333;
+}
+
+.order-status-cell-vd {
+  color: #666;
+}
+
+.action-cell-vd {
+  justify-content: center;
+}
+
+.action-button-vd {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.action-button-vd:hover {
+  background: #f0f0f0;
+  color: #e91e63;
+}
+
+.action-button-vd svg {
+  transition: all 0.2s ease;
+}
+
+.action-button-vd:hover svg {
+  stroke: #dc2626;
+}
+
+/* Business Info Panel */
+.business-info-panel-vd {
+  display: flex;
+  flex-direction: column;
+}
+
+.business-card-vd {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.profile-image-container-vd {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.profile-image-vd {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.profile-icon-vd {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.business-details-vd {
+  text-align: left;
+}
+
+.business-name-vd {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.owner-name-vd {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+.address-section-vd,
+.contact-section-vd {
+  margin-bottom: 16px;
+}
+
+.section-title-vd {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.address-text-vd,
+.contact-text-vd {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.expanded-details-row {
+  background-color: #f9f9f9;
+  font-size: 14px;
+  color: #444;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-top: 1px solid #eee;
+}
+
+.expanded-details-row .table-cell-vd {
+  padding: 12px 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .dashboard-container-vd {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .business-info-panel-vd {
+    order: -1;
+  }
+
+  .table-header-vd,
+  .table-row-vd {
+    grid-template-columns: 70px 130px 120px 100px 100px 100px 80px 80px 100px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vendor-dashboard-vd {
+    padding: 15px;
+  }
+
+  .dashboard-header-vd {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .table-header-vd,
+  .table-row-vd {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .table-header-vd {
+    display: none;
+  }
+
+  .table-row-vd {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+
+  .table-cell-vd {
+    justify-content: space-between;
+    padding: 4px 0;
+  }
+
+  .table-cell-vd::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #666;
+    font-size: 12px;
+  }
+
+  .business-card-vd {
+    padding: 20px;
+  }
+
+  .profile-image-vd {
+    height: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header-vd {
+    padding: 16px 20px;
+  }
+
+  .earnings-label-vd,
+  .orders-label-vd {
+    font-size: 14px;
+  }
+
+  .earnings-amount-vd,
+  .orders-count-vd {
+    font-size: 16px;
+  }
+
+  .business-name-vd {
+    font-size: 18px;
+  }
+}

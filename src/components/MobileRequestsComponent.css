@@ -1,0 +1,159 @@
+.mobile-requests-container-vdm {
+  min-height: 100vh;
+  background: #f8f9fa;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  padding-bottom: 100px; /* Space for bottom nav */
+}
+
+/* Header */
+.mobile-requests-header-vdm {
+  background: white;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.mobile-requests-title-vdm {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+/* Requests List */
+.mobile-requests-list-vdm {
+  padding: 16px;
+}
+
+.mobile-request-card-vdm {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.mobile-request-content-vdm {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+/* Customer Section */
+.mobile-customer-section-vdm {
+  flex: 1;
+}
+
+.mobile-customer-name-vdm {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e91e63;
+  margin: 0 0 8px 0;
+}
+
+.mobile-customer-address-vdm,
+.mobile-customer-time-vdm,
+.mobile-customer-phone-vdm,
+.mobile-request-price-vdm {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0;
+  line-height: 1.4;
+}
+
+.mobile-request-price-vdm {
+  font-weight: 600;
+  color: #333;
+  margin-top: 8px;
+}
+
+/* Order Section */
+.mobile-order-section-vdm {
+  text-align: right;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.mobile-order-id-vdm {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 4px 0;
+}
+
+.mobile-service-type-vdm {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  text-align: right;
+}
+
+/* Action Buttons */
+.mobile-request-actions-vdm {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.mobile-reject-button-vdm,
+.mobile-accept-button-vdm {
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.mobile-reject-button-vdm {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.mobile-reject-button-vdm:hover {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.mobile-accept-button-vdm {
+  background: linear-gradient(135deg, #e91e63 0%, #d81b60 100%);
+  color: white;
+}
+
+.mobile-accept-button-vdm:hover {
+  background: linear-gradient(135deg, #d81b60 0%, #c2185b 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(233, 30, 99, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 360px) {
+  .mobile-requests-list-vdm {
+    padding: 12px;
+  }
+
+  .mobile-request-card-vdm {
+    padding: 14px;
+  }
+
+  .mobile-request-content-vdm {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .mobile-order-section-vdm {
+    text-align: left;
+    margin-left: 0;
+  }
+
+  .mobile-service-type-vdm {
+    text-align: left;
+  }
+
+  .mobile-request-actions-vdm {
+    justify-content: center;
+  }
+}

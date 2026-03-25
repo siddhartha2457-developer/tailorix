@@ -1,0 +1,479 @@
+/* Mobile Profile Popup New Styles */
+.mobile-profile-popup-fullscreen-mpp {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 80px; /* Space for bottom navbar */
+  height: calc(100vh - 80px);
+  background: #f8f9fa;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header Styles */
+.mobile-profile-header3-mpp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 44px 20px 16px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+
+.mobile-profile-log-btn-mpp{
+      background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    margin-top: 15px;
+}
+.mobile-profile-back-btn-mpp {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-profile-back-btn-mpp:hover {
+  background: #f5f5f5;
+}
+
+.mobile-profile-title-mpp {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.mobile-profile-notification-btn-mpp {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-profile-notification-btn-mpp:hover {
+  background: #f5f5f5;
+}
+
+/* Content Area */
+.mobile-profile-content-mpp {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 20px 120px 20px; /* Extra bottom padding for navbar */
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+
+/* Enhanced iOS smooth scrolling */
+@supports (-webkit-overflow-scrolling: touch) {
+  .mobile-profile-content-mpp {
+    -webkit-overflow-scrolling: touch;
+    transform: translateZ(0);
+    will-change: scroll-position;
+  }
+}
+
+/* User Info Section */
+.mobile-user-info-section-mpp {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.mobile-user-name-row-mpp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.mobile-user-name-mpp {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e91e63;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-edit-icon-mpp {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  padding: 8px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.mobile-edit-icon-mpp:hover {
+  background: #f5f5f5;
+}
+
+.mobile-contact-info-mpp {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.mobile-contact-info-mpp p {
+  margin: 4px 0;
+}
+
+/* Info Table */
+.mobile-info-table-mpp {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.mobile-table-row-mpp {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.mobile-table-cell-mpp {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mobile-table-label-mpp {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.mobile-table-value-mpp {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Become Tailorix Section */
+.mobile-become-tailorix-section-mpp {
+  background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mobile-become-tailorix-section-mpp:active {
+  transform: scale(0.98);
+}
+
+.mobile-tailorix-icon-mpp {
+  flex-shrink: 0;
+}
+
+.mobile-tailorix-icon-mpp img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+
+.mobile-tailorix-text-mpp {
+  flex: 1;
+  color: white;
+}
+
+.mobile-tailorix-text-mpp h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: white;
+}
+
+.mobile-tailorix-text-mpp p {
+  font-size: 13px;
+  color: #ccc;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Measurements Section */
+.mobile-body-measurements-section-mpp {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.mobile-body-measurements-section-mpp:active {
+  transform: scale(0.98);
+}
+
+.mobile-measurements-icon-mpp {
+  flex-shrink: 0;
+}
+
+.mobile-measurements-icon-mpp img {
+  width: 32px;
+  height: 32px;
+}
+
+.mobile-measurements-text-mpp {
+  flex: 1;
+}
+
+.mobile-measurements-text-mpp h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.mobile-measurements-text-mpp p {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}
+
+.mobile-measurements-edit-mpp {
+  background: none;
+  border: none;
+  color: #666;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.mobile-measurements-edit-mpp:hover {
+  background: #f5f5f5;
+}
+
+/* Instagram Section */
+.mobile-connect-instagram-section-mpp {
+  background: white;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease;
+}
+
+.mobile-connect-instagram-section-mpp:active {
+  transform: scale(0.98);
+}
+
+.mobile-instagram-icon-placeholder-mpp {
+  flex-shrink: 0;
+}
+
+.mobile-instagram-icon-placeholder-mpp img {
+  width: 32px;
+  height: 32px;
+}
+
+.mobile-instagram-text-mpp {
+  flex: 1;
+}
+
+.mobile-instagram-text-mpp h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.mobile-instagram-text-mpp p {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}
+
+.mobile-instagram-edit-mpp {
+  background: none;
+  border: none;
+  color: #666;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.mobile-instagram-edit-mpp:hover {
+  background: #f5f5f5;
+}
+
+/* Menu Items */
+.mobile-menu-items-mpp {
+  background: white;
+  border-radius: 12px;
+  margin: 16px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.mobile-menu-item-mpp {
+  display: flex;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f5f5f5;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.mobile-menu-item-mpp:last-child {
+  border-bottom: none;
+}
+
+.mobile-menu-item-mpp:hover {
+  background-color: #f8f9fa;
+}
+
+.mobile-menu-item-mpp:active {
+  background-color: #f0f0f0;
+}
+
+.mobile-menu-icon-placeholder-mpp {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+.mobile-menu-icon-placeholder-mpp img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.mobile-menu-text-mpp {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.mobile-menu-arrow-mpp {
+  color: #999;
+  flex-shrink: 0;
+}
+
+.mobile-logout-item-mpp {
+  color: #333;
+}
+
+.mobile-logout-item-mpp .mobile-menu-text-mpp {
+  color: #333;
+}
+
+/* Loading Spinner */
+.mobile-loading-spinner-mpp {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #e91e63;
+  border-radius: 50%;
+  animation: spin-mpp 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin-mpp {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Safe area handling for devices with notches */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .mobile-profile-header3-mpp {
+    padding-top: calc(env(safe-area-inset-top) + 16px);
+  }
+}
+
+/* Show only on mobile devices */
+@media (max-width: 768px) {
+  .mobile-profile-popup-fullscreen-mpp {
+    display: flex;
+  }
+}
+
+/* Hide on desktop */
+@media (min-width: 769px) {
+  .mobile-profile-popup-fullscreen-mpp {
+    display: none !important;
+  }
+}
+
+/* Fine-tune for smaller mobile screens */
+@media (max-width: 480px) {
+  .mobile-profile-header3-mpp {
+    padding: 15px 16px 12px;
+  }
+
+  .mobile-profile-content-mpp {
+    padding: 0 16px 120px 16px;
+  }
+
+  .mobile-user-info-section-mpp,
+  .mobile-info-table-mpp,
+  .mobile-become-tailorix-section-mpp,
+  .mobile-body-measurements-section-mpp,
+  .mobile-connect-instagram-section-mpp,
+  .mobile-menu-items-mpp {
+    margin: 12px 0;
+  }
+
+  .mobile-table-row-mpp {
+    gap: 8px;
+  }
+
+  .mobile-menu-item-mpp {
+    padding: 14px 16px;
+  }
+}

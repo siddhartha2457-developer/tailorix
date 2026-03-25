@@ -1,0 +1,290 @@
+.check-prices-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.check-prices-modal {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  font-family: "Inter", sans-serif;
+}
+
+.modal-header {
+  padding: 24px 24px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-tailor-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+}
+
+.modal-verified {
+  height: 20px;
+  width: 20px;
+}
+
+.modal-tailor-type {
+  color: #666;
+  margin: 8px 0 16px 0;
+  font-size: 14px;
+}
+
+.modal-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.modal-stat img {
+  width: 16px;
+  height: 16px;
+}
+
+.price-table {
+  padding: 0 24px;
+}
+
+.table-header {
+  display: flex;
+  background: #f8f9fa;
+  padding: 16px 0;
+  font-weight: 600;
+  border-bottom: 1px solid #e9ecef;
+  color: #333;
+}
+
+.table-row-cp {
+  display: flex;
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+  align-items: center;
+}
+
+.table-col {
+  flex: 1;
+  padding: 0 8px;
+  font-size: 16px;
+}
+
+.table-col:first-child {
+  padding-left: 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.table-col:last-child {
+  padding-right: 0;
+}
+
+.price-col {
+  font-weight: 600;
+  color: #333;
+}
+
+.add-col {
+  display: flex;
+  justify-content: center;
+  flex: 0 0 60px;
+}
+
+.add-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #e91e63;
+  background: white;
+  color: #e91e63;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.add-btn:hover {
+  background: #fce4ec;
+  transform: scale(1.05);
+}
+
+.add-btn.selected {
+  background: #e91e63;
+  color: white;
+}
+
+.plus-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.quantity-badge {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+}
+
+/* Customer Notes Section */
+.customer-notes-section {
+  padding: 20px 24px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.notes-label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.customer-notes-textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.customer-notes-textarea:focus {
+  outline: none;
+  border-color: #e91e63;
+}
+
+.customer-notes-textarea::placeholder {
+  color: #999;
+}
+
+.modal-footer {
+  padding: 0 24px 24px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.call-btn,
+.book-btn {
+  flex: 1;
+  padding: 16px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.call-btn {
+  background: #333;
+  color: white;
+}
+
+.call-btn:hover {
+  background: #555;
+  transform: translateY(-1px);
+}
+
+.book-btn {
+  background: #e91e63;
+  color: white;
+}
+
+.book-btn:hover:not(:disabled) {
+  background: #ad1457;
+  transform: translateY(-1px);
+}
+
+.book-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .check-prices-modal {
+    margin: 10px;
+    max-width: none;
+  }
+
+  .modal-header {
+    padding: 20px 16px 16px;
+  }
+
+  .price-table {
+    padding: 0 16px;
+  }
+
+  .customer-notes-section {
+    padding: 16px;
+  }
+
+  .modal-footer {
+    padding: 0 16px 16px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .table-col {
+    font-size: 14px;
+  }
+
+  .modal-tailor-name {
+    font-size: 20px;
+  }
+}
+
+/* Scrollbar Styling */
+.check-prices-modal::-webkit-scrollbar {
+  width: 6px;
+}
+
+.check-prices-modal::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.check-prices-modal::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.check-prices-modal::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}

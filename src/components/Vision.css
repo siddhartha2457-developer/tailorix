@@ -1,0 +1,43 @@
+.vision-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 30px;
+    font-family: 'Inter', sans-serif;
+    justify-self: center;
+}
+
+.vision-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    max-width: 1007px;
+}
+.vision-content h2 {
+    font-size: 27px;
+    font-weight: 700;
+}
+.vision-content p {
+    font-size: 18px;
+    color: black;
+    line-height: 33px;
+}
+
+@media (max-width: 768px) {
+  .vision-section {
+    padding: 24px 12px;
+    gap: 14px;
+  }
+  .vision-content {
+    gap: 12px;
+    max-width: 100%;
+  }
+  .vision-content h2 {
+    font-size: 20px;
+  }
+  .vision-content p {
+    font-size: 14px;
+    line-height: 25px;
+  }
+}

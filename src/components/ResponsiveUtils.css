@@ -1,0 +1,23 @@
+/* Utility classes for responsive design */
+.desktop-only {
+  display: block;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  /* Ensure main content doesn't get hidden behind mobile navbar */
+  main {
+    padding-bottom: 100px !important;
+  }
+}

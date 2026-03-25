@@ -1,0 +1,394 @@
+.partner-container {
+  position: relative;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+}
+
+/* Main Partner Section */
+.partner-main-section {
+  background: linear-gradient(135deg, #ffffff 0%, #fce4ec 50%, #f8bbd9 100%);
+  padding: 100px 20px 140px 20px;
+  text-align: center;
+  position: relative;
+  min-height: 755px;
+}
+
+.partner-content {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 5;
+}
+
+.partner-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #333333;
+  margin: 0 0 24px 0;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.partner-subtitle {
+  font-size: 16px;
+  color: #555555;
+  margin: 0 0 40px 0;
+  line-height: 1.5;
+  text-align: center;
+  font-weight: 400;
+}
+
+.register-btn {
+  background-color: #e91e63;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+  display: inline-block;
+}
+
+.register-btn:hover {
+  background-color: #d81b60;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+}
+
+/* Overlapping Get Started Section */
+.get-started-section {
+  position: absolute;
+  bottom: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1000px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.get-started-content {
+  padding: 40px;
+}
+
+.get-started-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.get-started-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 12px 0;
+}
+
+.get-started-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.get-started-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Requirements List */
+.requirements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.requirement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.check-icon {
+  background-color: #4caf50;
+  color: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: bold;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.requirement-content {
+  flex: 1;
+}
+
+.requirement-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.requirement-desc {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Video Section */
+.video-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-placeholder {
+  width: 100%;
+  height: 280px;
+  background: #ffdada;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border: 2px dashed #ccc;
+}
+
+.play-button {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.play-button:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.play-icon {
+  color: white;
+  font-size: 20px;
+  margin-left: 3px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .partner-main-section {
+    padding: 40px 20px 100px 20px;
+    min-height: 350px;
+  }
+
+  .partner-title {
+    font-size: 32px;
+  }
+
+  .get-started-content {
+    padding: 30px 20px;
+  }
+
+  .get-started-body {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .partner-container {
+    height: auto;
+    margin-bottom: 80px;
+  }
+
+  .partner-main-section {
+    padding: 60px 20px 120px 20px;
+    min-height: 300px;
+  }
+
+  .partner-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+
+  .partner-subtitle {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  .register-btn {
+    font-size: 15px;
+    padding: 12px 24px;
+  }
+
+  .get-started-section {
+    position: absolute;
+    transform: none;
+    left: 20px;
+    bottom: -540px;
+    width: 95%;
+    max-width: none;
+    margin: 20px auto 0;
+    border-radius: 12px;
+  }
+
+  .get-started-content {
+    padding: 24px 20px;
+  }
+
+  .get-started-title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .get-started-subtitle {
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .get-started-body {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .requirements-list {
+    gap: 16px;
+  }
+
+  .requirement-item {
+    gap: 10px;
+  }
+
+  .requirement-title {
+    font-size: 15px;
+  }
+
+  .requirement-desc {
+    font-size: 13px;
+  }
+
+  .video-placeholder {
+    height: 200px;
+    background: #ffdada;
+  }
+
+  .play-button {
+    width: 50px;
+    height: 50px;
+  }
+
+  .play-icon {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .partner-container {
+    margin-bottom: 60px;
+  }
+
+  .partner-main-section {
+    padding: 40px 15px 80px 15px;
+    margin-top: 35px;
+  }
+
+  .partner-title {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .partner-subtitle {
+    font-size: 14px;
+  }
+
+  .register-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  .get-started-section {
+    width: 90%;
+    margin: 15px auto 0;
+  }
+
+  .get-started-content {
+    padding: 20px 15px;
+  }
+
+  .get-started-title {
+    font-size: 18px;
+  }
+
+  .get-started-subtitle {
+    font-size: 13px;
+  }
+
+  .requirements-list {
+    gap: 14px;
+  }
+
+  .requirement-title {
+    font-size: 14px;
+  }
+
+  .requirement-desc {
+    font-size: 12px;
+  }
+
+  .check-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+  }
+
+  .video-placeholder {
+    height: 160px;
+  }
+
+  .play-button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .play-icon {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .partner-main-section {
+    padding: 30px 10px 60px 10px;
+  }
+
+  .partner-title {
+    font-size: 20px;
+  }
+
+  .get-started-content {
+    padding: 16px 12px;
+  }
+
+  .get-started-title {
+    font-size: 16px;
+  }
+
+  .video-placeholder {
+    height: 140px;
+  }
+}

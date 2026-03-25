@@ -1,0 +1,112 @@
+.mobile-dashboard-bottom-nav-vdm {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid #f0f0f0;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+  padding: 8px 16px 20px;
+  display: none;
+}
+
+.mobile-dashboard-bottom-nav-container-vdm {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.dashboard-nav-item-vdm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  min-width: 60px;
+  position: relative;
+}
+
+.dashboard-nav-icon-vdm {
+  margin-bottom: 4px;
+  color: #9ca3af;
+  transition: color 0.2s ease;
+  position: relative;
+}
+
+.dashboard-indicator-bar-vdm {
+  width: 45px;
+  height: 5px;
+  background-color: #e21960;
+  border-radius: 0 0 50px 50px;
+  position: absolute;
+  top: -6px;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.dashboard-nav-item-vdm.active .dashboard-nav-icon-vdm {
+  color: #e21960;
+}
+
+.dashboard-nav-item-vdm.active .dashboard-indicator-bar-vdm {
+  opacity: 1;
+}
+
+.dashboard-nav-label-vdm {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+  transition: color 0.2s ease;
+  text-align: center;
+}
+
+.dashboard-nav-item-vdm.active .dashboard-nav-label-vdm {
+  color: #e21960;
+  font-weight: 600;
+}
+
+.dashboard-nav-badge-vdm {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #e21960;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Show only on mobile devices */
+@media (max-width: 768px) {
+  .mobile-dashboard-bottom-nav-vdm {
+    display: block;
+  }
+}
+
+/* Hide on desktop */
+@media (min-width: 769px) {
+  .mobile-dashboard-bottom-nav-vdm {
+    display: none !important;
+  }
+}
+
+/* Safe area for devices with notches */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .mobile-dashboard-bottom-nav-vdm {
+    padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  }
+}

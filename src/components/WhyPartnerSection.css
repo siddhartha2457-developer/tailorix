@@ -1,0 +1,162 @@
+.why-partner-section {
+  background-color: #ffffff;
+  padding: 80px 20px;
+  font-family: 'Inter', sans-serif;
+  margin-top: 100px;
+}
+
+.why-partner-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.why-partner-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: black;
+  margin: 15px 0 70px 0;
+  text-align: center;
+  line-height: 1.3;
+  position: relative;
+  display: inline-block;
+  padding: 0 80px;
+  font-family: 'Inter';
+}
+
+.why-partner-title::before,
+.why-partner-title::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 165px;
+  height: 1px;
+  background-color: black;
+  transform: translateY(-50%);
+}
+
+.why-partner-title::before {
+  left: -120px;
+}
+
+.why-partner-title::after {
+  right: -120px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 140px;
+  max-width: 1075px;
+  margin: 0 auto;
+}
+
+.benefit-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.icon-placeholder {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Placeholder styling - remove when you add your icons */
+  /* background-color: #f5f5f5;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  color: #999;
+  font-size: 12px; */
+}
+
+/* .icon-placeholder::before {
+  content: "Icon";
+  font-size: 10px;
+  color: #999;
+} */
+
+.icon-placeholder img {
+  height: 65px;
+}
+
+.benefit-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: black;
+  margin: 0 0 12px 0;
+  line-height: 1.3;
+  font-family: 'Inter';
+}
+
+.benefit-description {
+  font-size: 16px;
+  color: black;
+  margin: 0;
+  line-height: 1.5;
+  max-width: 200px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .why-partner-section {
+    padding: 60px 20px;
+    margin-top: 500px;
+  }
+  .why-partner-title::before,
+.why-partner-title::after {
+ display: none;
+}
+
+  .why-partner-title {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 400px;
+  }
+
+  .benefit-description {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .why-partner-section {
+    padding: 40px 15px;
+  }
+
+  .why-partner-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .benefits-grid {
+    gap: 30px;
+  }
+
+  .benefit-title {
+    font-size: 16px;
+  }
+
+  .benefit-description {
+    font-size: 13px;
+  }
+}
+
+/* When you add your actual icons, remove the placeholder styling */
+.icon-placeholder.has-icon {
+  background-color: transparent;
+  border: none;
+}
+
+.icon-placeholder.has-icon::before {
+  display: none;
+}

@@ -1,0 +1,353 @@
+/* Mobile Edit Tailor Profile Specific Styles */
+.mobile-fullscreen-popup-etp {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 100px); /* Account for bottom navbar */
+  bottom: 80px;
+  background-color: white;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Header for edit forms */
+.mobile-edit-header-etp {
+  display: flex;
+  align-items: center;
+  padding: 44px 20px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.mobile-back-btn-etp {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.mobile-back-btn-etp:hover {
+  background: #f5f5f5;
+}
+
+.mobile-edit-title-etp {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.mobile-header-spacer-etp {
+  width: 40px;
+}
+
+/* Content area for edit forms */
+.mobile-edit-content-etp {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 20px 120px;
+  background-color: #f8f9fa;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+}
+
+/* Enhanced iOS smooth scrolling */
+@supports (-webkit-overflow-scrolling: touch) {
+  .mobile-edit-content-etp {
+    -webkit-overflow-scrolling: touch;
+    transform: translateZ(0);
+    will-change: scroll-position;
+  }
+}
+
+/* Form groups */
+.mobile-form-group-etp {
+  margin-bottom: 24px;
+}
+
+.mobile-form-label-etp {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.mobile-form-input-etp,
+.mobile-form-select-etp {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+  background: white;
+  transition: border-color 0.2s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.mobile-form-input-etp:focus,
+.mobile-form-select-etp:focus {
+  border-color: #e91e63;
+  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.mobile-form-input-disabled-etp {
+  background: #f5f5f5;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.mobile-form-select-etp {
+  cursor: pointer;
+}
+
+.mobile-form-select-etp option {
+  padding: 8px;
+}
+
+/* Submit button */
+.mobile-submit-btn-etp {
+  width: 100%;
+  background: #e91e63;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 20px;
+}
+
+.mobile-submit-btn-etp:hover {
+  background: #ad1457;
+}
+
+.mobile-submit-btn-etp:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Messages */
+.mobile-form-message-etp {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px;
+  border-radius: 8px;
+  background-color: rgba(0, 128, 0, 0.1);
+}
+
+/* Loading state */
+.mobile-loading-container-etp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-grow: 1;
+  background-color: #f8f9fa;
+  padding: 40px;
+}
+
+.mobile-loading-spinner-etp {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #e91e63;
+  border-radius: 50%;
+  animation: spin-etp 1s linear infinite;
+}
+
+@keyframes spin-etp {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Button group for multiple inputs in a row */
+.mobile-button-group-etp {
+  display: flex;
+  gap: 12px;
+}
+
+.mobile-button-group-etp > div {
+  flex: 1;
+}
+
+/* Selection buttons */
+.mobile-selection-btn-etp {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background: white;
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mobile-selection-btn-etp:hover {
+  border-color: #e91e63;
+  color: #e91e63;
+}
+
+.mobile-selection-btn-etp.active {
+  background: #e91e63;
+  border-color: #e91e63;
+  color: white;
+}
+
+/* Phone input specific styles */
+.mobile-mobile-input-container-etp {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.2s ease;
+  background: white;
+}
+
+.mobile-mobile-input-container-etp:focus-within {
+  border-color: #e91e63;
+  box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+}
+
+.mobile-country-code-etp {
+  background: #f5f5f5;
+  padding: 12px 16px;
+  border-right: 1px solid #e0e0e0;
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.mobile-mobile-input-etp {
+  border: none;
+  border-radius: 0;
+  flex: 1;
+  padding-right: 50px;
+}
+
+.mobile-mobile-input-etp:focus {
+  box-shadow: none;
+}
+
+/* Address inputs */
+.mobile-address-input-etp {
+  margin-bottom: 12px;
+}
+
+.mobile-address-input-etp:last-child {
+  margin-bottom: 0;
+}
+
+/* Input with icon */
+.mobile-input-with-icon-etp {
+  position: relative;
+}
+
+.mobile-input-edit-icon-etp {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  pointer-events: none;
+}
+
+/* Terms & Conditions checkbox */
+.mobile-terms-section-etp {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.mobile-terms-checkbox-label-etp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+.mobile-checkbox-input-etp {
+  display: none;
+}
+
+.mobile-checkbox-custom-etp {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #4caf50;
+  border-radius: 4px;
+  background: #4caf50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mobile-checkbox-custom-etp svg {
+  margin: 0;
+}
+
+.mobile-checkbox-text-etp {
+  font-weight: 500;
+}
+
+/* Safe area handling for devices with notches */
+@supports (padding-top: env(safe-area-inset-top)) {
+  .mobile-edit-header-etp {
+    padding-top: calc(env(safe-area-inset-top) + 16px);
+  }
+}
+
+/* Responsive adjustments for very small screens */
+@media (max-width: 480px) {
+  .mobile-edit-header-etp {
+    padding: 15px 16px 12px;
+  }
+
+  .mobile-edit-content-etp {
+    padding: 20px 16px 120px;
+  }
+
+  .mobile-form-group-etp {
+    margin-bottom: 20px;
+  }
+
+  .mobile-button-group-etp {
+    flex-direction: row;
+    gap: 8px;
+  }
+}

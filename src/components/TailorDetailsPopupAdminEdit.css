@@ -1,0 +1,321 @@
+/* Overlay for the popup */
+.tailor-details-popup-overlay-adminedit {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker overlay */
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  overflow-y: auto;
+}
+
+/* Main popup container */
+.tailor-details-popup-adminedit {
+  background: white;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px; /* Adjusted width to match screenshot */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: modalSlideIn-adminedit 0.3s ease-out;
+  margin: auto;
+  padding: 0; /* No padding on the container itself, content sections will have it */
+  overflow: hidden; /* Ensures rounded corners clip content */
+}
+
+@keyframes modalSlideIn-adminedit {
+  from {
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Profile Header Section */
+.profile-header-adminedit {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background-color: #1f2937; /* Dark background for header */
+  color: white;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.profile-image-adminedit {
+  width: 72px; /* Larger avatar */
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white; /* White border around avatar */
+  flex-shrink: 0;
+}
+
+.name-details-adminedit {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  min-width: 0; /* Allow text to truncate */
+}
+
+.tailor-name-adminedit {
+  font-size: 24px; /* Larger font size */
+  font-weight: 600;
+  color: white; /* White text for main name */
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.business-name-adminedit {
+  font-size: 18px; /* Smaller font size for business name */
+  font-weight: 500;
+  color: #e91e63; /* Pink color for business name */
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Info Card Section */
+.info-card-adminedit {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin: -30px 24px 24px 24px; /* Overlaps header, centered horizontally */
+  padding: 24px;
+  position: relative; /* For z-index */
+  z-index: 10; /* Ensures it's above the header's background */
+}
+
+.stats-row-adminedit {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.stat-item-adminedit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+  flex: 1;
+  min-width: 120px; /* Ensure items don't get too small */
+}
+
+.stat-item-adminedit svg {
+  color: #ffc107; /* Star color */
+}
+
+.contact-info-adminedit {
+  margin-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.contact-info-adminedit p {
+  display: flex;
+  align-items: flex-start; /* Align text to top if it wraps */
+  gap: 8px;
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.contact-info-adminedit p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-info-adminedit svg {
+  flex-shrink: 0; /* Prevent icon from shrinking */
+  color: #6b7280; /* Icon color */
+  margin-top: 2px; /* Adjust vertical alignment */
+}
+
+/* Aadhaar Documents Section */
+.aadhaar-section-adminedit {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 0 24px 24px 24px; /* Padding for this section */
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.aadhaar-card-container-adminedit {
+  flex: 1;
+  min-width: 180px; /* Minimum width for each card */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f9fafb;
+}
+
+.aadhaar-label-adminedit {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.aadhaar-image-adminedit {
+  width: 100%;
+  max-width: 200px; /* Max width for the image */
+  height: auto;
+  border-radius: 4px;
+  object-fit: contain;
+  border: 1px solid #d1d5db;
+}
+
+/* Form Message */
+.form-message-adminedit {
+  background-color: #ffebee;
+  color: #f44336;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 0 24px 20px 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Action Buttons */
+.action-buttons-adminedit {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px;
+  border-top: 1px solid #e5e7eb;
+  background-color: #f8fafc; /* Light background for footer */
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+.reject-button-adminedit,
+.approve-button-adminedit {
+  flex: 1;
+  padding: 14px 20px;
+  border-radius: 25px; /* Pill shape */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reject-button-adminedit {
+  background: white;
+  color: #e91e63;
+  border: 1px solid #e91e63;
+}
+
+.reject-button-adminedit:hover {
+  background: #fce7f0; /* Lighter pink on hover */
+  transform: translateY(-1px);
+}
+
+.approve-button-adminedit {
+  background: linear-gradient(135deg, #e91e63, #d81b60);
+  color: white;
+  border: none;
+}
+
+.approve-button-adminedit:hover {
+  background: linear-gradient(135deg, #d81b60, #c2185b);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(236, 72, 153, 0.3);
+}
+
+.reject-button-adminedit:disabled,
+.approve-button-adminedit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 520px) {
+  .tailor-details-popup-adminedit {
+    margin: 20px;
+    max-width: none;
+  }
+
+  .profile-header-adminedit {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .profile-image-adminedit {
+    width: 60px;
+    height: 60px;
+  }
+
+  .tailor-name-adminedit {
+    font-size: 20px;
+  }
+
+  .business-name-adminedit {
+    font-size: 16px;
+  }
+
+  .info-card-adminedit {
+    margin: -20px 16px 16px 16px;
+    padding: 16px;
+  }
+
+  .stats-row-adminedit {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .stat-item-adminedit {
+    min-width: unset;
+  }
+
+  .contact-info-adminedit p {
+    font-size: 14px;
+  }
+
+  .aadhaar-section-adminedit {
+    flex-direction: column;
+    padding: 0 16px 16px 16px;
+    gap: 16px;
+  }
+
+  .aadhaar-card-container-adminedit {
+    min-width: unset;
+    padding: 12px;
+  }
+
+  .action-buttons-adminedit {
+    flex-direction: column;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .reject-button-adminedit,
+  .approve-button-adminedit {
+    padding: 12px 15px;
+    font-size: 15px;
+  }
+}

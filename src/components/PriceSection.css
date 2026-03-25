@@ -1,0 +1,239 @@
+.price-section {
+  padding: 40px 20px;
+  /* background-color: #f8f9fa; */
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(226, 25, 96, 0.2) 100%);
+
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", sans-serif;
+  margin: 0;
+}
+
+.price-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #e91e63;
+  margin: 0 0 8px 0;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #e91e63;
+  margin: 0;
+  font-weight: 400;
+}
+
+.pricing-cards {
+  display: flex;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  flex: 1;
+  min-width: 300px;
+  max-width: 350px;
+  border: 2px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease; /* Added for smooth transition */
+}
+
+/* New style for active plan card */
+.active-plan-card {
+  border-color: #e21960; /* Pink border for active plan */
+  box-shadow: 0 4px 16px rgba(226, 25, 96, 0.3); /* Enhanced shadow */
+}
+
+.basic-card {
+  border-color: #e91e63;
+}
+
+.card-header4 {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.plan-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* New style for the checkmark icon */
+.checkmark-icon {
+  color: #4caf50; /* Green color for the checkmark */
+  margin-left: 5px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #e91e63;
+}
+
+.plan-description {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 20px 0;
+  line-height: 1.4;
+}
+
+.features-list {
+  margin-bottom: 24px;
+}
+
+.feature-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.feature-row:last-child {
+  border-bottom: none;
+}
+
+.feature-label {
+  color: #333;
+  font-weight: 500;
+  flex: 1;
+}
+
+.feature-value {
+  /* color: #666; */
+  text-align: right;
+  max-width: 50%;
+  font-size: 13px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #333;
+  color: white;
+}
+
+.basic-btn {
+  background-color: #e91e63;
+  color: white;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  background: black;
+}
+
+.price-wrapper {
+  text-align: right;
+  position: relative;
+}
+
+.discount-badge {
+  position: absolute;
+  top: -15px;
+  right: 0;
+  background-color: #facc15; /* Yellow */
+  color: #111827;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 0 0 4px 4px;
+  font-size: 13px;
+}
+
+.price-values {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-top: 8px;
+}
+
+.current-price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.original-price {
+  font-size: 16px;
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.basic-btn:hover {
+  background-color: #d81b60;
+}
+
+.know-more-btn {
+  width: 100%;
+  margin: 12px 0;
+  padding: 8px 0;
+  border: none;
+  background: none;
+  color: #e21960;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  transition: color 0.2s;
+}
+
+.know-more-btn:hover {
+  color: #d81b60;
+}
+
+
+@media (max-width: 768px) {
+  .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pricing-card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .main-title {
+    font-size: 24px;
+  }
+  .price-section {
+    margin: 6% 0;
+  }
+    /* .features-list {
+    display: none;
+  }
+  .pricing-card.expanded .features-list {
+    display: block;
+  } */
+}

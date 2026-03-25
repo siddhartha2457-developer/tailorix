@@ -1,0 +1,22 @@
+.mobile-dashboard-with-requests-vdm {
+  min-height: 100vh;
+  background: #f8f9fa;
+  position: relative;
+}
+
+/* Ensure content doesn't overlap with bottom nav */
+.mobile-dashboard-with-requests-vdm > * {
+  padding-bottom: 80px;
+}
+
+@media (max-width: 768px) {
+  .mobile-dashboard-with-requests-vdm {
+    display: block;
+  }
+}
+
+@media (min-width: 769px) {
+  .mobile-dashboard-with-requests-vdm {
+    display: none;
+  }
+}
